@@ -1,7 +1,7 @@
 [**Home**](Home)
 
 
-# [**Configuration**](Configuration)
+## [**Configuration**](Configuration)
 
 * [**Database**](Configuration-Database)
 * [**Miscellaneous**](Configuration-Miscellaneous)
@@ -22,7 +22,8 @@
 [**ReAct**](ReAct)
 
 
-### [**Actions**](ReAct-Actions)
+## [**Actions**](ReAct-Actions)
+
 * [**File**](ReAct-File-Action)
 * [**Google**](ReAct-Google-Action)
 * [**Image**](ReAct-Image-Action)
@@ -36,10 +37,10 @@
 * [**YouTube**](ReAct-YouTube-Action)
 
 
-[**User Management**](User_Management)
+## [**User Management**](User_Management)
 
 
-[**Few-shot Prompting**](Few-shot_Prompting)
+## [**Few-shot Prompting**](Few-shot_Prompting)
 
 
-[**Extending Chloe**](Extending_Chloe)
+## [**Extending Chloe**](Extending_Chloe)
