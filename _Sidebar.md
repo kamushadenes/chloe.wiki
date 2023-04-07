@@ -12,4 +12,5 @@
     * [**Slack**](Slack)
     * [**Telegram**](Telegram)
 * [**User Management**](User_Management)
+* [**Few-shot prompting](Few-shot_prompting)
 * [**Extending Chloe**](Extending_Chloe)
