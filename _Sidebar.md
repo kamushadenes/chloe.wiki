@@ -21,8 +21,7 @@
 
 ## [**ReAct**](ReAct)
 
-
-## [**Actions**](ReAct-Actions)
+### [**Actions**](ReAct-Actions)
 
 * [**File**](ReAct-File-Action)
 * [**Google**](ReAct-Google-Action)
