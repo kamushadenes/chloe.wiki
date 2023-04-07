@@ -1,3 +1,5 @@
+# Database
+
 Chloe uses GORM as its ORM, so you can use any database supported by GORM.
 
 Currently, the drivers for PostgreSQL, MySQL, SQLite, and SQL Server are implemented, but you
