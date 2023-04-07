@@ -3,7 +3,7 @@
     * [**Database**](Database)
     * [**Miscellaneous**](Miscellaneous)
     * [**OpenAI**](OpenAI)
-    * [**Timeouts](Timeouts)
+    * [**Timeouts**](Timeouts)
 * **Interfaces**
     * [**Command Line Interface**](CLI)
     * [**Discord**](Discord)
@@ -11,3 +11,5 @@
     * [**iOS**](iOS)
     * [**Slack**](Slack)
     * [**Telegram**](Telegram)
+* [**User Management**](User Management)
+* [**Extending Chloe**](Extending Chloe)
