@@ -1,1 +1,6 @@
 * [Home](home)
+* [Configuration](configuration)
+    * [Database](database)
+    * [Miscellaneous](miscellaneous)
+    * [OpenAI](openai)
+* [Interfaces](interfaces)
