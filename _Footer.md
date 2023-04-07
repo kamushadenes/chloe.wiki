@@ -1,3 +1,1 @@
-[Chloe](https://github.com/kamushadenes/chloe) by [Henrique Goncalves](https://github.com/kamushadenes)
-
-License: [GPL-3.0](https://github.com/kamushadenes/chloe/blob/main/LICENSE.md)
+Got any question? Feel free to [open an issue](https://github.com/kamushadenes/chloe/issues/new/choose) or [start a discussion](https://github.com/kamushadenes/chloe/discussions/new/choose)!
