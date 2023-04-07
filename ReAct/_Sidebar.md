@@ -1,2 +1,2 @@
 * [**Home**](Home)
-* [**Actions**](ReAct:-Actions)
+* [**Actions**](ReAct-Actions)
