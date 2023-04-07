@@ -11,7 +11,7 @@ automatically upon first interaction and usually don't need to be managed manual
 Still, there are some cases where you may want to manage users manually, such as deleting them (and
 their messages), merging users that came from different interfaces (e.g. Telegram and Discord) into
 one,
-or [adding API keys to users for use with HTTP](https://github.com/kamushadenes/chloe/blob/main/docs/http.md#authentication).
+or [adding API keys to users for use with HTTP](Interface_HTTP#authentication).
 
 User management is done through the command line.
 

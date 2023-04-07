@@ -44,7 +44,7 @@ existing examples.
 # 4. (Optional) Add few-shot examples
 
 You can optionally add few-shot examples to help Chloe detect the action.
-See [Few-shot prompting](https://github.com/kamushadenes/chloe/tree/main/resources/prompts/chatgpt).
+See [Few-shot prompting](Few-shot_Prompting).
 
 # 5. Give back to the community
 

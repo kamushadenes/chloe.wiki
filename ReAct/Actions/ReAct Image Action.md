@@ -20,4 +20,4 @@ are listed here for convenience.
 
 `Show me a picture of a cat`
 
-![show me a picture of a cat](https://github.com/kamushadenes/chloe/raw/main/.github/resources/images/cat.png)
+![show me a picture of a cat](.github/resources/images/cat.png)

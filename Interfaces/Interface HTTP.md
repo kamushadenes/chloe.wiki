@@ -96,7 +96,7 @@ image as a response.
 curl -N -X POST -H "Content-Type: application/json" -d '{"content": "show me a picture of a cat"}' http://localhost:8080/api/complete
 ```
 
-![show me a picture of a cat](../.github/resources/images/cat.png)
+![show me a picture of a cat](.github/resources/images/cat.png)
 
 #### Audio
 
