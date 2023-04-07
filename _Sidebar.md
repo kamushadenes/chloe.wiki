@@ -2,7 +2,6 @@
 * [**Configuration**](Configuration)
 * [**Interfaces**](Interfaces)
 * [**ReAct**](ReAct)
-    * [**Actions**](ReAct:-Actions)
 * [**User Management**](User_Management)
 * [**Few-shot Prompting**](Few-shot_Prompting)
 * [**Extending Chloe**](Extending_Chloe)
