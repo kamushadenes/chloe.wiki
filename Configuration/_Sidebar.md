@@ -1,3 +1,3 @@
 * [Home](Home)
 * [Configuration](Configuration)
-  * [Database](Configuration: Database)
+  * [Database](Configuration_Database)
