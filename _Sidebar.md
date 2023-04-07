@@ -1,3 +1,1 @@
-<ul>
-<li><a href="">Home</a></li>
-</ul>
+* [Home](home)
