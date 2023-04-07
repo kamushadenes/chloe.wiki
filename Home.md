@@ -1,1 +1,1 @@
-Welcome to the chloe wiki!
+Welcome to the Chloe wiki!
