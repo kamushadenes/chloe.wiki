@@ -1,5 +1,3 @@
-# OpenAI
-
 OpenAI is the main AI provider for Chloe. It is used for all the AI-related features, such as
 image generation, summarization, moderation, etc.
 
