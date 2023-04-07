@@ -1,7 +1,7 @@
 [**Home**](Home)
 
 
-[**Configuration**](Configuration)
+# [**Configuration**](Configuration)
 
 * [**Database**](Configuration-Database)
 * [**Miscellaneous**](Configuration-Miscellaneous)
@@ -9,7 +9,7 @@
 * [**Timeouts**](Configuration-Timeouts)
 
 
-**Interfaces**
+## **Interfaces**
 
 * [**CLI**](Interface-CLI)
 * [**Discord**](Interface-Discord)
@@ -22,7 +22,7 @@
 [**ReAct**](ReAct)
 
 
-[**Actions**](ReAct-Actions)
+### [**Actions**](ReAct-Actions)
 * [**File**](ReAct-File-Action)
 * [**Google**](ReAct-Google-Action)
 * [**Image**](ReAct-Image-Action)
