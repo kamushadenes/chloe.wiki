@@ -4,6 +4,10 @@
     * [**Miscellaneous**](Configuration-Miscellaneous)
     * [**OpenAI**](Configuration-OpenAI)
     * [**Timeouts**](Configuration-Timeouts)
+
+Chloe supports a variety of interfaces, which are the ways in which you can interact with her. Each
+interface has its own set of configuration options, which are described in the relevant section.
+
 * **Interfaces**
     * [**CLI**](Interface-CLI)
     * [**Discord**](Interface-Discord)
