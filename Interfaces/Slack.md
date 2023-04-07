@@ -6,7 +6,7 @@ need to expose your bot to the internet. The provided manifest will create a bot
 scopes and configurations.
 
 1. Create your app at https://api.slack.com/apps using the
-   provided [manifest](https://github.com/kamushadenes/chloe/blob/main/docs/files/slack_manifest.json).
+   provided [manifest](Interfaces/files/slack_manifest.json).
 2. Copy the bot token and the app level token to the environment variables.
 3. Just chat.
 

@@ -3,6 +3,7 @@
     * [**Database**](Database)
     * [**Miscellaneous**](Miscellaneous)
     * [**OpenAI**](OpenAI)
+    * [**Timeouts](Timeouts)
 * **Interfaces**
     * [**Command Line Interface**](CLI)
     * [**Discord**](Discord)
