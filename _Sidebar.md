@@ -11,5 +11,5 @@
     * [**iOS**](iOS)
     * [**Slack**](Slack)
     * [**Telegram**](Telegram)
-* [**User Management**](User Management)
-* [**Extending Chloe**](Extending Chloe)
+* [**User Management**](User_Management)
+* [**Extending Chloe**](Extending_Chloe)
