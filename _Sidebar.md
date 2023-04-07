@@ -1,15 +1,15 @@
 # [**Home**](Home)
 
+## Configuring Chloe
 
-## [**Configuration**](Configuration)
-
+* [**Overview**](Configuration)
+* [**Database**](Configuration-Database)
 * [**Database**](Configuration-Database)
 * [**Miscellaneous**](Configuration-Miscellaneous)
 * [**OpenAI**](Configuration-OpenAI)
 * [**Timeouts**](Configuration-Timeouts)
 
-
-## **Interfaces**
+## Interfaces
 
 * [**CLI**](Interface-CLI)
 * [**Discord**](Interface-Discord)
@@ -18,10 +18,12 @@
 * [**Slack**](Interface-Slack)
 * [**Telegram**](Interface-Telegram)
 
+## ReAct
 
-## [**ReAct**](ReAct)
+* [**What is ReAct**](What_is_ReAct)
+* [**What are Actions**](ReAct-Actions)
 
-### [**Actions**](ReAct-Actions)
+### Actions
 
 * [**File**](ReAct-File-Action)
 * [**Google**](ReAct-Google-Action)
@@ -35,11 +37,14 @@
 * [**Wikipedia**](ReAct-Wikipedia-Action)
 * [**YouTube**](ReAct-YouTube-Action)
 
+## User Management
 
-## [**User Management**](User_Management)
+* [**Managing Users**](Managing_Users)
 
+## Improving Responses
 
-## [**Few-shot Prompting**](Few-shot_Prompting)
+* [**Few-shot Prompting**](Few-shot_Prompting)
 
+## Extending Chloe
 
-## [**Extending Chloe**](Extending_Chloe)
+* [**How to add a new Action**](How_to_add_a_new_Action)
