@@ -9,7 +9,7 @@ Chloe also supports Azure's version of OpenAI. To use it, set the `CHLOE_USE_AZU
 variable to true, as well as filling `CHLOE_AZURE_API_VERSION`, `CHLOE_AZURE_BASE_URL`
 and `CHLOE_AZURE_ENGINE` appropriately.
 
-# Configuration
+## Configuration
 
 | Environment Variable                | Default Value               | Description                                                                                                                                                                                                                        | Options                                                                                                         |
 |-------------------------------------|-----------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|

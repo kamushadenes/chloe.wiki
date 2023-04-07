@@ -1,5 +1,3 @@
-# Configuration
-
 There are several defaults defined in the `config` package, including things like database
 connection string, generated image sizes and timeouts. Those can be overridden by setting the
 relevant environment variables.
